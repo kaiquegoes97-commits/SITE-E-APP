@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #101211;
+  --surface: #1a1d1a;
+  --surface-alt: #22261f;
+  --text: #f2f4ec;
+  --dim: #9aa392;
+  --border: #2e332b;
+  --accent: #bff747;
+  --on-accent: #141a05;
+  --accent-soft: rgba(191, 247, 71, 0.13);
+  --amber: #ffb03a;
+  --danger: #ff7a6b;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+/* Modo claro: o app segue o aparelho do aluno. O verde-limão escurece um
+   pouco para continuar legível sobre fundo claro. */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #f3f5ee;
+    --surface: #ffffff;
+    --surface-alt: #edf1e2;
+    --text: #181c12;
+    --dim: #5f6a56;
+    --border: #dde3cf;
+    --accent: #548c00;
+    --on-accent: #ffffff;
+    --accent-soft: rgba(84, 140, 0, 0.1);
+    --amber: #a86e00;
+    --danger: #c93a2c;
+  }
+}
+
+/* Phone tap targets: at least 36px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+}

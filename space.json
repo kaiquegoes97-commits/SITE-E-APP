@@ -1,0 +1,8 @@
+{
+  "description": "Site painel do dono para controlar acessos de alunos, assinaturas e Pix do aplicativo de academia.",
+  "entry": "client/dist/index.html",
+  "name": "Painel do Dono - Academia",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "painel-do-dono-academia"
+}

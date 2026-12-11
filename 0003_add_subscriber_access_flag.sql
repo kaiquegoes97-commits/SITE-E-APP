@@ -1,0 +1,1 @@
+ALTER TABLE subscribers ADD COLUMN access_enabled INTEGER NOT NULL DEFAULT 1;
